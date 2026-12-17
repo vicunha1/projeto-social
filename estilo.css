@@ -338,3 +338,9 @@ body{margin:0}
   .topo-site .cabeçalho a{padding:2px 6px}
   .slider{aspect-ratio:16/10}
 }
+
+/* Logo visível e carrossel sem cortar o texto das imagens */
+.topo-site #logo{position:relative;z-index:2}
+.slider{aspect-ratio:1600/675;background:#fff}
+.slide img{object-fit:contain;background:#fff}
+@media(max-width:768px){.slider{aspect-ratio:1600/675}}
