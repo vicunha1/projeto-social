@@ -359,3 +359,15 @@ body{margin:0}
 .seta-carrossel{background:transparent;box-shadow:none;color:#015b30;font-size:42px;font-weight:700;text-shadow:0 1px 0 #fff,0 0 10px rgba(255,255,255,.95)}
 .seta-carrossel:hover,.seta-carrossel:focus-visible{background:transparent;color:#013d20;outline:none}
 @media(max-width:768px){.seta-carrossel{font-size:34px}}
+
+/* Carrossel maior, sem espaço branco; bolinhas menores; setas visíveis */
+body{margin:0}
+.slider{width:100vw;max-width:none;margin:0;aspect-ratio:1600/675;background:transparent}
+.slides,.slide,.slide img{height:100%}
+.slide img{object-fit:cover}
+.manual-navegação{width:100%;left:0;margin:0;justify-content:center;gap:8px;bottom:10px}
+.manual-btn{width:10px;height:10px;padding:0;border-width:1.5px}
+.navegação-auto{width:100%;left:0;margin:0;justify-content:center;gap:8px;bottom:10px}
+.navegação-auto div{width:10px;height:10px;padding:0;border-width:1.5px}
+.seta-carrossel{color:#015b30;text-shadow:0 1px 0 rgba(255,255,255,.9),0 0 8px rgba(255,255,255,.9)}
+@media(max-width:768px){.manual-btn,.navegação-auto div{width:8px;height:8px}}
