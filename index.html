@@ -84,6 +84,14 @@
 
     </div>
 
+    <button class="seta-carrossel seta-anterior" type="button" aria-label="Imagem anterior">&#10094;</button>
+    <button class="seta-carrossel seta-proxima" type="button" aria-label="Próxima imagem">&#10095;</button>
     <script src="script.js"></script>
+    <script>
+      const radios=[...document.querySelectorAll('input[name="radio-btn"]')];
+      const atual=()=>Math.max(0,radios.findIndex(r=>r.checked));
+      document.querySelector('.seta-anterior').addEventListener('click',()=>{radios[(atual()-1+radios.length)%radios.length].checked=true});
+      document.querySelector('.seta-proxima').addEventListener('click',()=>{radios[(atual()+1)%radios.length].checked=true});
+    </script>
 </body>
 </html>

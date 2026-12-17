@@ -344,3 +344,10 @@ body{margin:0}
 .slider{aspect-ratio:1600/675;background:#fff}
 .slide img{object-fit:contain;background:#fff}
 @media(max-width:768px){.slider{aspect-ratio:1600/675}}
+
+/* Setas do carrossel */
+.slider{position:relative}
+.seta-carrossel{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:44px;height:44px;border:0;border-radius:50%;background:rgba(1,91,48,.88);color:#fff;font-size:24px;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.seta-anterior{left:14px}.seta-proxima{right:14px}
+.seta-carrossel:hover,.seta-carrossel:focus-visible{background:#015b30;outline:3px solid #fff}
+@media(max-width:768px){.seta-carrossel{width:38px;height:38px;font-size:20px}.seta-anterior{left:8px}.seta-proxima{right:8px}}
