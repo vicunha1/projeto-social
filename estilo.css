@@ -300,3 +300,22 @@ body {
     margin: 14rem 0 0 -12.5rem;
   }
 }
+
+/* Responsivo de verdade em qualquer tela, mantendo verde/laranja originais */
+*{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0}
+.elemento-gradiente{width:100%;margin:0}
+.cabeçalho{margin:14px 16px 0;flex-wrap:wrap;justify-content:center}
+#botao-aluno{margin:10px auto 0;width:auto;padding:6px 22px;text-align:center}
+.material-symbols-outlined{position:static;margin:10px auto 0}
+#logo{display:block;width:min(220px,55vw);margin:8px auto}
+.slider{position:relative;width:100%;height:auto;aspect-ratio:16/7;margin:0}
+.slides{height:100%}
+.slide img{width:100%;height:100%;object-fit:cover;display:block}
+.manual-navegação,.navegação-auto{left:50%;transform:translateX(-50%);width:auto;margin:0;bottom:14px}
+@media(max-width:768px){
+  .cabeçalho{font-size:13px;gap:2px}
+  #botao-aluno{display:block;font-size:16px}
+  .slider{aspect-ratio:4/3}
+}
